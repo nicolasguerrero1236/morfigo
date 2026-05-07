@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MorfiGO — Sistema de pedidos online para restaurantes</title>
+  <meta name="description" content="MorfiGO es la plataforma SaaS para que tu restaurante tenga su propio sistema de pedidos online, integrado con WhatsApp y sin comisiones." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito:ital,wght@0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <img src="morfigo-logo.png" alt="MorfiGO" class="logo-img" />
+        <span class="logo-text">MorfiGO</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#problema">Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#demo">Demo</a>
+        <a href="#testimonios">Testimonios</a>
+      </nav>
+      <a href="#cta" class="btn btn-primary btn-sm">Solicitar demo</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#problema">Problema</a>
+      <a href="#solucion">Solución</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#demo">Demo</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#cta" class="btn btn-primary">Solicitar demo</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <h1>Vendé más con tu propio<br/><span class="gradient-text">sistema de pedidos online</span>.</h1>
+        <p class="lead">Página de pedidos, WhatsApp integrado y gestión completa para restaurantes y negocios gastronómicos. Sin comisiones, sin intermediarios.</p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary btn-lg">Solicitar demo →</a>
+          <a href="#demo" class="btn btn-ghost btn-lg">Ver cómo funciona</a>
+        </div>
+
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="laptop">
+          <div class="laptop-screen">
+            <div class="dash">
+              <div class="dash-side">
+                <div class="dash-logo">M</div>
+                <div class="dash-icon active"></div>
+                <div class="dash-icon"></div>
+                <div class="dash-icon"></div>
+                <div class="dash-icon"></div>
+              </div>
+              <div class="dash-main">
+                <div class="dash-row">
+                  <div class="dash-stat"><span>Ventas hoy</span><strong>$184.500</strong><em class="up">+12%</em></div>
+                  <div class="dash-stat"><span>Pedidos</span><strong>47</strong><em class="up">+8%</em></div>
+                  <div class="dash-stat"><span>Ticket prom.</span><strong>$3.925</strong><em class="up">+4%</em></div>
+                </div>
+                <div class="dash-chart">
+                  <svg viewBox="0 0 300 80" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#FF7A00" stop-opacity="0.6"/>
+                        <stop offset="100%" stop-color="#FF7A00" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0,60 C40,40 60,55 90,35 C120,15 150,45 180,30 C210,15 240,25 300,10 L300,80 L0,80 Z" fill="url(#g1)"/>
+                    <path d="M0,60 C40,40 60,55 90,35 C120,15 150,45 180,30 C210,15 240,25 300,10" fill="none" stroke="#FF7A00" stroke-width="2"/>
+                  </svg>
+                </div>
+                <div class="dash-orders">
+                  <div class="order-row"><span class="ord-id">#1042</span><span>2x Hamburguesa Doble</span><span class="ord-status ok">Listo</span></div>
+                  <div class="order-row"><span class="ord-id">#1041</span><span>1x Pizza Napolitana</span><span class="ord-status warn">Cocina</span></div>
+                  <div class="order-row"><span class="ord-id">#1040</span><span>3x Café + Medialunas</span><span class="ord-status new">Nuevo</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-hero"></div>
+            <div class="phone-title">La Brasa Burger</div>
+            <div class="phone-cats"><span class="active">Burgers</span><span>Pizzas</span><span>Bebidas</span></div>
+            <div class="phone-item"><div class="thumb"></div><div><strong>Doble Cheddar</strong><em>$4.200</em></div></div>
+            <div class="phone-item"><div class="thumb b"></div><div><strong>Crispy BBQ</strong><em>$4.500</em></div></div>
+            <div class="phone-cta">Hacer pedido</div>
+          </div>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS / SOCIAL PROOF -->
+  <section class="proof">
+    <div class="container">
+      <p class="proof-label">Restaurantes y negocios gastronómicos que confían en MorfiGO</p>
+      <div class="proof-logos">
+        <span>BRO'S BURGUER Y LOMOS</span><span>DON PEPE POLLO A LAS LEÑAS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA -->
+  <section class="section" id="problema">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">El problema</span>
+        <h2>Tu restaurante pierde dinero todos los días.</h2>
+        <p>Si seguís dependiendo de WhatsApp, planillas o apps que cobran comisiones altísimas, estás dejando ventas en la mesa.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card problem reveal">
+          <div class="ico">💬</div>
+          <h3>Pedidos perdidos en WhatsApp</h3>
+          <p>Mensajes mezclados, pedidos olvidados y errores que cuestan clientes.</p>
+        </div>
+        <div class="card problem reveal">
+          <div class="ico">🌐</div>
+          <h3>Sin página de pedidos propia</h3>
+          <p>No tenés un lugar profesional donde tus clientes vean el menú y compren.</p>
+        </div>
+        <div class="card problem reveal">
+          <div class="ico">📋</div>
+          <h3>Gestión desordenada</h3>
+          <p>No sabés cuánto vendiste, qué se pidió más, ni qué stock te queda.</p>
+        </div>
+        <div class="card problem reveal">
+          <div class="ico">💸</div>
+          <h3>Comisiones altísimas</h3>
+          <p>Las apps de delivery se llevan hasta el 30% de cada venta.</p>
+        </div>
+        <div class="card problem reveal">
+          <div class="ico">📱</div>
+          <h3>Imagen poco profesional</h3>
+          <p>Tus clientes esperan una experiencia moderna, rápida y prolija.</p>
+        </div>
+        <div class="card problem reveal">
+          <div class="ico">⏰</div>
+          <h3>Negocio cerrado fuera de horario</h3>
+          <p>Sin sistema online, dejás de vender cuando no estás atendiendo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUCION -->
+  <section class="section dark-section" id="solucion">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow orange">La solución</span>
+        <h2>MorfiGO: tu sistema de pedidos, <span class="gradient-text">a tu medida</span>.</h2>
+        <p>Una plataforma todo-en-uno para que tu restaurante venda online con tu marca, sin intermediarios y sin comisiones.</p>
+      </div>
+
+      <div class="grid grid-3" id="funciones">
+        <div class="feature reveal">
+          <div class="feat-ico">🍔</div>
+          <h3>Página de pedidos personalizada</h3>
+          <p>Tu marca, tu menú, tu dominio. Una experiencia premium para tus clientes.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feat-ico">💬</div>
+          <h3>WhatsApp integrado</h3>
+          <p>Cada pedido llega directo a tu WhatsApp listo para confirmar.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feat-ico">🧠</div>
+          <h3>Panel administrativo</h3>
+          <p>Controlá todo desde un solo lugar: pedidos, productos y ventas.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feat-ico">🍕</div>
+          <h3>Gestión de productos</h3>
+          <p>Cargá categorías, fotos, precios y promos en segundos.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feat-ico">📈</div>
+          <h3>Estadísticas de ventas</h3>
+          <p>Conocé tus productos top, tus mejores horarios y tu facturación.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feat-ico">📱</div>
+          <h3>100% adaptable a celulares</h3>
+          <p>Tus clientes piden cómodo desde cualquier dispositivo.</p>
+        </div>
+        <div class="features-centered">
+          <div class="feature reveal">
+            <div class="feat-ico">🚫</div>
+            <h3>Sin comisiones</h3>
+            <p>Tarifa fija mensual. Cada peso de tu venta es tuyo.</p>
+          </div>
+          <div class="feature reveal">
+            <div class="feat-ico">⚡</div>
+            <h3>Listo en 24hs</h3>
+            <p>Te lo dejamos andando rápido para que empieces a vender ya.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANDINGS SHOWCASE -->
+  <section class="section" id="demo">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Páginas de pedidos</span>
+        <h2>Diseñadas para vender, hechas para tu rubro.</h2>
+        <p>Ejemplos reales del tipo de página que tu negocio puede tener con MorfiGO.</p>
+      </div>
+
+      <div class="showcase">
+        <!-- Burger -->
+        <div class="mockup reveal">
+          <div class="mock-top">
+            <div class="mock-hero burger"></div>
+            <div class="mock-name">Bro's Burger y Lomos</div>
+            <div class="mock-tags"><span class="active">Burgers</span><span>Combos</span><span>Bebidas</span></div>
+            <div class="mock-item"><div class="mt-img b1"></div><div class="mt-info"><strong>Doble Cheddar</strong><span>Carne 180g, doble cheddar, panceta</span><em>$14.200</em></div><button>+</button></div>
+            <div class="mock-item"><div class="mt-img b2"></div><div class="mt-info"><strong>Crispy BBQ</strong><span>Pollo crispy, BBQ ahumado, cebolla</span><em>$12.500</em></div><button>+</button></div>
+            <div class="mock-promo">🔥 2x1 los miércoles</div>
+            <div class="mock-cta">Ver carrito (2) — $8.700</div>
+          </div>
+          <p class="mock-label">Hamburguesería</p>
+        </div>
+
+        <!-- Pizza -->
+        <div class="mockup reveal">
+          <div class="mock-top">
+            <div class="mock-hero pizza"></div>
+            <div class="mock-name">Napoli Pizzería</div>
+            <div class="mock-tags"><span>Clásicas</span><span class="active">Especiales</span><span>Empanadas</span></div>
+            <div class="mock-item"><div class="mt-img p1"></div><div class="mt-info"><strong>Napolitana</strong><span>Mozzarella, tomate, ajo</span><em>$11.800</em></div><button>+</button></div>
+            <div class="mock-item"><div class="mt-img p2"></div><div class="mt-info"><strong>Cuatro Quesos</strong><span>Mozza, parmesano, roquefort, provolone</span><em>$13.400</em></div><button>+</button></div>
+            <div class="mock-promo">🍕 Combo familiar -20%</div>
+            <div class="mock-cta">Hacer pedido</div>
+          </div>
+          <p class="mock-label">Pizzería</p>
+        </div>
+
+        <!-- Coffee -->
+        <div class="mockup reveal">
+          <div class="mock-top">
+            <div class="mock-hero coffee"></div>
+            <div class="mock-name">Café Roma</div>
+            <div class="mock-tags"><span class="active">Cafés</span><span>Pastelería</span><span>Brunch</span></div>
+            <div class="mock-item"><div class="mt-img c1"></div><div class="mt-info"><strong>Flat White</strong><span>Espresso doble, leche texturizada</span><em>$4.800</em></div><button>+</button></div>
+            <div class="mock-item"><div class="mt-img c2"></div><div class="mt-info"><strong>Medialunas x3</strong><span>Manteca artesanal</span><em>$3.500</em></div><button>+</button></div>
+            <div class="mock-promo">☕ Café + medialuna $4.900</div>
+            <div class="mock-cta">Pedir ahora</div>
+          </div>
+          <p class="mock-label">Cafetería</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- BENEFICIOS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Beneficios</span>
+        <h2>Resultados reales para tu negocio.</h2>
+      </div>
+      <div class="grid grid-5 benefits">
+        <div class="benefit reveal"><strong>+35%</strong><p>Más pedidos al mes</p></div>
+        <div class="benefit reveal"><strong>-80%</strong><p>Menos errores</p></div>
+        <div class="benefit reveal"><strong>100%</strong><p>Más profesional</p></div>
+        <div class="benefit reveal"><strong>★ 4.9</strong><p>Clientes más felices</p></div>
+        <div class="benefit reveal"><strong>24/7</strong><p>Tu negocio abierto</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section dark-section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow orange">Cómo funciona</span>
+        <h2>En 3 pasos estás vendiendo más.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <h3>Creamos tu sistema</h3>
+          <p>Diseñamos y configuramos tu página de pedidos con tu marca y tu menú.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <h3>Recibís pedidos automáticamente</h3>
+          <p>Tus clientes piden online y los pedidos llegan a tu WhatsApp y panel.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <h3>Vendés más</h3>
+          <p>Más visibilidad, más profesionalismo y cero comisiones por cada venta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Testimonios</span>
+        <h2>Restaurantes que ya están vendiendo con MorfiGO.</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="testimonial reveal">
+          <p>"Pasamos del caos del WhatsApp a tener todo ordenado. En el primer mes aumentamos un 40% las ventas online."</p>
+          <div class="t-author">
+            <div class="t-avatar">P</div>
+            <div><strong>Pablo Guerrero</strong><span>Dueño · Bro's Burger y Lomos</span></div>
+          </div>
+        </div>
+        <div class="testimonial reveal">
+          <p>"Lo mejor: no pago más comisiones. Y el sistema es tan simple que lo usa hasta mi mamá."</p>
+          <div class="t-author">
+            <div class="t-avatar">D</div>
+            <div><strong>Daniela Nocetti</strong><span>Dueña · Bro's Burger y Lomos</span></div>
+          </div>
+        </div>
+        <div class="testimonial reveal">
+          <p>"Pasamos de anotar los pedidos en papel a tener todo digitalizado. Ahora es mucho más fácil y rápido."</p>
+          <div class="t-author">
+            <div class="t-avatar">J</div>
+            <div><strong>Jose</strong><span>Dueño · Don Pepe Pollo a la Leña</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="cta">
+    <div class="container">
+      <div class="cta-box reveal">
+        <span class="eyebrow orange">Empezá hoy</span>
+        <h2>Tu negocio merece <span class="gradient-text">vender mejor</span>.</h2>
+        <p>Sumate a los restaurantes que ya están escalando sus ventas con MorfiGO.</p>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" placeholder="Nombre de tu restaurante" required />
+          <input type="tel" placeholder="WhatsApp" required />
+          <button type="submit" class="btn btn-primary btn-lg">Quiero MorfiGO →</button>
+        </form>
+        <p class="cta-foot">Respuesta en menos de 24hs · Sin compromiso</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="logo">
+          <img src="morfigo-logo.png" alt="MorfiGO" class="logo-img logo-img-lg" />
+          <span class="logo-text logo-text-lg">MorfiGO</span>
+        </a>
+        <p class="foot-tag">El sistema de pedidos online de los restaurantes que crecen.</p>
+      </div>
+      <div class="foot-links">
+        <h4>Producto</h4>
+        <a href="#funciones">Funciones</a>
+        <a href="#demo">Demo</a>
+        <a href="#cta">Solicitar acceso</a>
+      </div>
+      <div class="foot-links">
+        <h4>Contacto</h4>
+        <a href="mailto:morfigocontacto@gmail.com">morfigocontacto@gmail.com</a>
+        <a href="https://wa.me/3512208096?text=Hola%21%20Quiero%20informacion%20sobre%20MorfiGO%20para%20mi%20negocio." target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/morfigo.app?igsh=cjN4ZnB2bGg2MjYz&utm_source=qr" target="_blank">Instagram</a>
+      </div>
+      <div class="foot-social">
+        <a href="https://www.instagram.com/morfigo.app?igsh=cjN4ZnB2bGg2MjYz&utm_source=qr" target="_blank" aria-label="Instagram" class="social">IG</a>
+        <a href="#" aria-label="WhatsApp" class="social">WA</a>
+        <a href="#" aria-label="Email" class="social">@</a>
+      </div>
+    </div>
+    <div class="container copy">
+      <p>© <span id="year"></span> MorfiGO. Hecho por GNdev.</p>
+    </div>
+    <a href="https://wa.me/3512208096?text=Hola%21%20Quiero%20informacion%20sobre%20MorfiGO%20para%20mi%20negocio." target="_blank" class="wa-float" aria-label="WhatsApp">💬</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
