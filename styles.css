@@ -345,6 +345,41 @@ h1 {
 .feature h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .feature p { color: var(--muted); font-size: 14px; }
 
+/* ============== DATABASE SECTION ============== */
+.db-panel {
+  background:
+    radial-gradient(120% 160% at 90% 10%, rgba(255,122,0,0.16) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+}
+.db-head { max-width: 780px; margin-bottom: 24px; }
+.db-head h2 {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.1;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+.db-head p { color: var(--muted); font-size: 16px; }
+.db-points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.db-item {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  display: grid;
+  gap: 8px;
+}
+.db-item strong { color: var(--orange); font-size: 18px; line-height: 1; }
+.db-item span { color: var(--muted); font-size: 14px; }
+
 /* ============== SHOWCASE (mockups) ============== */
 .showcase {
   display: grid; grid-template-columns: repeat(3, 1fr);
@@ -595,6 +630,8 @@ h1 {
   .showcase { grid-template-columns: 1fr; }
   .features-centered { flex-direction: column; align-items: stretch; }
   .features-centered .feature { flex: 1 1 auto; }
+  .db-panel { padding: 28px 22px; }
+  .db-points { grid-template-columns: 1fr; }
 
   .admin-panel { grid-template-columns: 1fr; }
   .admin-side { flex-direction: row; overflow-x: auto; padding: 14px; }
